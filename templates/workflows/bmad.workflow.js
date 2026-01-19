@@ -1,7 +1,6 @@
 export default {
   name: 'BMAD Method',
-  controller: controller('bmad-po'),
-
+  
   tracks: {
     question: 'What is your project size?',
     options: {
