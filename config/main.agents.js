@@ -13,6 +13,7 @@ module.exports = [
       path.join(promptsDir, 'bmad', 'shared', 'system-files-protection.md'),
       path.join(promptsDir, 'bmad', 'controller', 'PO.md'),
     ],
+    engine: 'claude',
   },
 
   // BMAD agents
@@ -26,6 +27,7 @@ module.exports = [
       path.join(promptsDir, 'bmad', '01-analyst', 'workflow.md'),
       path.join(promptsDir, 'bmad', '01-analyst', 'chained', 'step-01-vision.md'),
     ],
+    engine: 'claude',
     chainedPromptsPath: [
       path.join(promptsDir, 'bmad', '01-analyst', 'chained', 'step-02-users.md'),
       path.join(promptsDir, 'bmad', '01-analyst', 'chained', 'step-03-metrics.md'),
@@ -43,6 +45,7 @@ module.exports = [
       path.join(promptsDir, 'bmad', '02-pm', '01-prd', 'workflow.md'),
       path.join(promptsDir, 'bmad', '02-pm', '01-prd', 'chained', 'step-01-discovery.md'),
     ],
+    engine: 'claude',
     chainedPromptsPath: [
       path.join(promptsDir, 'bmad', '02-pm', '01-prd', 'chained', 'step-02-success.md'),
       path.join(promptsDir, 'bmad', '02-pm', '01-prd', 'chained', 'step-03-journeys.md'),
@@ -65,6 +68,7 @@ module.exports = [
       path.join(promptsDir, 'bmad', '03-ux-designer', 'workflow.md'),
       path.join(promptsDir, 'bmad', '03-ux-designer', 'chained', 'step-01-discovery.md'),
     ],
+    engine: 'claude',
     chainedPromptsPath: [
       path.join(promptsDir, 'bmad', '03-ux-designer', 'chained', 'step-02-core-experience.md'),
       path.join(promptsDir, 'bmad', '03-ux-designer', 'chained', 'step-03-emotional-response.md'),
@@ -90,6 +94,7 @@ module.exports = [
       path.join(promptsDir, 'bmad', '04-architect', 'workflow.md'),
       path.join(promptsDir, 'bmad', '04-architect', 'chained', 'step-01-context.md'),
     ],
+    engine: 'claude',
     chainedPromptsPath: [
       path.join(promptsDir, 'bmad', '04-architect', 'chained', 'step-02-starter.md'),
       path.join(promptsDir, 'bmad', '04-architect', 'chained', 'step-03-decisions.md'),
@@ -109,6 +114,7 @@ module.exports = [
       path.join(promptsDir, 'bmad', '02-pm', '02-epics', 'workflow.md'),
       path.join(promptsDir, 'bmad', '02-pm', '02-epics', 'chained', 'step-01-validate-prerequisites.md'),
     ],
+    engine: 'claude',
     chainedPromptsPath: [
       path.join(promptsDir, 'bmad', '02-pm', '02-epics', 'chained', 'step-02-design-epics.md'),
       path.join(promptsDir, 'bmad', '02-pm', '02-epics', 'chained', 'step-03-create-stories.md'),
@@ -124,6 +130,7 @@ module.exports = [
       path.join(promptsDir, 'bmad', '05-tea', 'murat.md'),
       path.join(promptsDir, 'bmad', '05-tea', '01-test-design', 'instructions.md'),
     ],
+    engine: 'claude',
   },
   {
     id: 'bmad-readiness',
@@ -135,6 +142,7 @@ module.exports = [
       path.join(promptsDir, 'bmad', '02-pm', '03-readiness', 'workflow.md'),
       path.join(promptsDir, 'bmad', '02-pm', '03-readiness', 'chained', 'step-01-prd-analysis.md'),
     ],
+    engine: 'claude',
     chainedPromptsPath: [
       path.join(promptsDir, 'bmad', '02-pm', '03-readiness', 'chained', 'step-02-epic-coverage.md'),
       path.join(promptsDir, 'bmad', '02-pm', '03-readiness', 'chained', 'step-03-ux-alignment.md'),
@@ -151,6 +159,7 @@ module.exports = [
       path.join(promptsDir, 'bmad', '06-sm', 'bob.md'),
       path.join(promptsDir, 'bmad', '06-sm', '01-sprint-planning', 'instructions.md'),
     ],
+    engine: 'claude',
   },
   {
     id: 'bmad-stories',
@@ -161,6 +170,7 @@ module.exports = [
       path.join(promptsDir, 'bmad', '06-sm', 'bob.md'),
       path.join(promptsDir, 'bmad', '06-sm', '02-create-story', 'instructions.xml'),
     ],
+    engine: 'claude',
   },
   {
     id: 'bmad-dev',
@@ -172,5 +182,6 @@ module.exports = [
       path.join(promptsDir, 'bmad', '07-dev', '01-dev-story', 'instructions.xml'),
       path.join(promptsDir, 'bmad', '07-dev', '01-dev-story', 'checklist.md'),
     ],
+    engine: 'claude',
   },
 ];
